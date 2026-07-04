@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>QUITO LUXURY MOTORS | Elite Automotive Engineering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#121317",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-tertiary-fixed": "#261a00",
+                    "surface-container-lowest": "#0d0e12",
+                    "background": "#121317",
+                    "on-surface-variant": "#c4c7c7",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "outline-variant": "#444748",
+                    "on-tertiary": "#402d00",
+                    "secondary-container": "#474746",
+                    "tertiary-container": "#110a00",
+                    "surface-variant": "#343539",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "surface-bright": "#38393d",
+                    "tertiary-fixed": "#ffdf9f",
+                    "primary": "#c9c6c5",
+                    "primary-container": "#0b0b0b",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "on-tertiary-fixed-variant": "#5a430e",
+                    "error": "#ffb4ab",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#91763c",
+                    "on-surface": "#e3e2e7",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary": "#e3c281",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-primary": "#5f5e5e",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container-highest": "#343539",
+                    "surface": "#121317",
+                    "tertiary-fixed-dim": "#e3c281",
+                    "surface-container-high": "#292a2e",
+                    "outline": "#8e9192",
+                    "surface-container-low": "#1a1b1f",
+                    "surface-container": "#1e1f23",
+                    "on-secondary-container": "#b7b5b4",
+                    "inverse-on-surface": "#2f3034",
+                    "surface-tint": "#c9c6c5",
+                    "error-container": "#93000a",
+                    "on-error-container": "#ffdad6",
+                    "inverse-surface": "#e3e2e7",
+                    "on-primary": "#313030",
+                    "on-background": "#e3e2e7",
+                    "on-primary-container": "#7b7979"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "stack-lg": "64px",
+                    "stack-sm": "16px",
+                    "gutter": "24px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "stack-md": "32px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Manrope"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0b0b0b;
+            color: #e3e2e7;
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            background: rgba(28, 28, 28, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(11,11,11,0) 0%, rgba(11,11,11,0.8) 70%, rgba(11,11,11,1) 100%);
+        }
+        .brand-logo-anim {
+            animation: slide 30s linear infinite;
+        }
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar (Shared Component Mobile Execution) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-[30px] border-b-2 border-primary/20 flex justify-between items-center px-5 py-4">
+<div class="font-display-lg text-[24px] text-primary tracking-tighter uppercase">QUITO LUXURY MOTORS</div>
+<button class="text-primary p-2">
+<span class="material-symbols-outlined" style="font-size: 32px;">menu</span>
+</button>
+</nav>
+<main class="pt-[64px]">
+<!-- Hero Section -->
+<section class="relative h-[751px] w-full flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A side-profile shot of a matte charcoal gray luxury SUV parked on a modern cobblestone street in Quito at sunset. The majestic Pichincha volcano rises in the background under a warm, golden sky. High-end architectural glass buildings flank the street, reflecting the soft orange light. The scene is shot with a shallow depth of field, highlighting the vehicle's sharp engineering lines and premium finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWLZgIp9ooo4Kt-x0gAbmf8Nb8x3y_rWZLkHhmFnpDWTwvXrZ3x0YNODsPBK7dLoGjyzuyxZiRI7Qh691_GL1zXM-S08qGGCoeiFPEg2RwxDL8ErzmTW8irJiP8v3S35CZqrxoNVua6wd-GAeEPnCWu3w4riPHb6a5RxnAgCMObNVW9rw_-3P5W06t6Lncko4WHhoS4Nx1aWND_uO2tb1HXpQZ2pHYvKzj2ZNR5R-fmFbnjiSkU-9bNLIa893lnV_ftR1VlCnrIdEo"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile pb-12 w-full">
+<p class="font-label-caps text-tertiary mb-2 uppercase tracking-[0.2em]">High-Altitude Excellence</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-6 leading-tight">
+                    Engineering <br/> For The Andes
+                </h1>
+<div class="flex flex-col gap-4">
+<button class="bg-tertiary text-on-tertiary-fixed font-label-caps py-4 px-8 w-full tracking-widest hover:scale-[1.02] transition-transform duration-300">
+                        INQUIRE NOW
+                    </button>
+<button class="border border-tertiary text-tertiary font-label-caps py-4 px-8 w-full tracking-widest bg-transparent hover:scale-[1.02] transition-transform duration-300">
+                        EXPLORE INVENTORY
+                    </button>
+</div>
+</div>
+</section>
+<!-- Brand Logo Slider -->
+<section class="py-12 bg-surface-container-lowest overflow-hidden border-y border-outline-variant/30">
+<div class="flex brand-logo-anim whitespace-nowrap gap-12 items-center opacity-40 grayscale contrast-125">
+<!-- Duplicate logos for seamless scroll -->
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">MERCEDES-BENZ</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">PORSCHE</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">LAND ROVER</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">AUDI</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">BMW</span>
+<!-- Loop -->
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">MERCEDES-BENZ</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">PORSCHE</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">LAND ROVER</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">AUDI</span>
+<span class="font-display-lg text-headline-md tracking-tighter mx-4">BMW</span>
+</div>
+</section>
+<!-- Featured Inventory List -->
+<section class="px-margin-mobile py-stack-lg">
+<div class="flex justify-between items-end mb-stack-md">
+<div>
+<p class="font-label-caps text-tertiary mb-2 uppercase">Curated Collection</p>
+<h2 class="font-display-lg-mobile text-[32px] text-on-surface">Available Now</h2>
+</div>
+<div class="pb-1 text-primary border-b border-primary font-label-caps">VIEW ALL</div>
+</div>
+<div class="flex flex-col gap-8">
+<!-- Vehicle Card 1 -->
+<div class="bg-surface-container-low border border-outline-variant/20 overflow-hidden">
+<div class="h-64 relative">
+<img class="w-full h-full object-cover" data-alt="A front-three-quarter view of a pristine white luxury sedan parked inside a minimalist, dark showroom in Quito. The lighting is focused and dramatic, casting soft shadows on the floor and highlighting the sleek, aerodynamic curves of the car. The environment is clean with polished concrete floors and dark charcoal walls, evoking a premium, high-tech atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-UkOLP3bSyr6EvFLoEGhvr2s0lZimLm0L-P60_0tfCLbofkqJ4nRbmAFOExwXOEg4h4u818EGzadSV3lekuWTxaPDtPqmjqlV3KiYtvH5p_QFhie6cVBH-Coow-BR8_57-mq56hELu4UJnryWm5RHulabWzUzttLnw0t8sAyE-BkxQoyjWaaL2sxNh9TG1xDEmsQSiamsqKRWwTPkoCUL-euzosRwPlSIXD9-xvGpF2Ldv3mWFnmmigXgFgtDBb9OpUf3rtc0xSCF"/>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary-fixed px-3 py-1 font-label-caps">NEW ARRIVAL</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-on-surface text-2xl">2024 S-Class Sedan</h3>
+<p class="font-body-md text-tertiary font-bold">$145,000</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mt-4 border-t border-outline-variant/20 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">speed</span>
+<span class="font-label-caps">0-100 KM/H: 4.5S</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">settings_input_component</span>
+<span class="font-label-caps">V8 BITURBO</span>
+</div>
+</div>
+<button class="w-full border border-outline text-on-surface py-4 font-label-caps tracking-widest hover:bg-surface-variant transition-colors">
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Vehicle Card 2 -->
+<div class="bg-surface-container-low border border-outline-variant/20 overflow-hidden">
+<div class="h-64 relative">
+<img class="w-full h-full object-cover" data-alt="Close up of a deep metallic blue luxury off-road vehicle ascending a rugged, sun-drenched mountain trail in the Ecuadorian highlands. Dust kicks up behind the large, blacked-out alloy wheels. The background shows expansive green valleys and distant Andean peaks under a clear, crisp sky. The photo emphasizes power, durability, and high-end outdoor luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ8cUCY7pAK5gIhJlJnRRNsBIOkdwq00UdyMUbaBLmOlhrASnDIKePUNeRJJwCSKhVzoJKmFhmiqVX6lf9skIPUAWlLbZoebeFWTc5H41UcH34VS1yNu5kEnkNIOj4xrtx-xEewCNu4PXDm8nSC9xRERUs7ipnHRMYvEHGH8y1piDeKaFQkZgep53oLvBIMmRu34v_bHpnuuTCTcfG-mjmUbiUbTxG_GLeHMg-xtbjmKpFdz6rYU6D2tvArS4ZiDBKAuOc2FKN16so"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-on-surface text-2xl">Defender 110 Elite</h3>
+<p class="font-body-md text-tertiary font-bold">$118,500</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mt-4 border-t border-outline-variant/20 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">terrain</span>
+<span class="font-label-caps">4WD ADAPTIVE</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+<span class="font-label-caps">PANGEA GREEN</span>
+</div>
+</div>
+<button class="w-full border border-outline text-on-surface py-4 font-label-caps tracking-widest hover:bg-surface-variant transition-colors">
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Inspired) -->
+<section class="bg-surface-container-highest px-margin-mobile py-stack-lg">
+<h2 class="font-display-lg-mobile text-[32px] text-on-surface mb-stack-md text-center">Elite Services</h2>
+<div class="grid grid-cols-1 gap-4">
+<div class="glass-panel p-8 rounded-none flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-tertiary text-[48px] mb-4">home_repair_service</span>
+<h4 class="font-headline-md text-on-surface mb-2">Master Workshop</h4>
+<p class="text-on-surface-variant font-body-md">Precision maintenance by certified European engineers in Quito.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-panel p-6 rounded-none flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-tertiary text-[32px] mb-2">security</span>
+<h4 class="font-label-caps text-on-surface">Armored</h4>
+</div>
+<div class="glass-panel p-6 rounded-none flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-tertiary text-[32px] mb-2">history_edu</span>
+<h4 class="font-label-caps text-on-surface">Heritage</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-stack-lg border-b border-outline-variant/30">
+<div class="px-margin-mobile mb-8">
+<h2 class="font-display-lg-mobile text-[32px] text-on-surface mb-2">Visit the Showroom</h2>
+<p class="text-on-surface-variant">Experience luxury in the heart of the capital.</p>
+</div>
+<div class="h-64 w-full grayscale contrast-125 brightness-75">
+<img class="w-full h-full object-cover" data-alt="A stylistic architectural map rendering of Quito's northern business district, featuring the luxury motors showroom location. The map uses a dark mode palette of deep blacks, grays, and glowing gold lines for primary streets. The aesthetic is clean, minimalist, and technical, reflecting the brand's sophisticated identity." data-location="Quito, Ecuador" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpz5SrM-Lci1bguCBxRqyC8qQOgQyxgfQZ5jZ6n55Z_Nrgv_kde-JJUEmep-J55EBFctm3vJ_k_BL1wkYU0YtLi8fAFp8HNGAeTCzQvC1trA7s5uH1LEmNRkScwCaN2ROrXgMuOHE7ceHPIjg3ivM4R_meq7TLjJzCGBur_Gd3ggN191uSRmzaCkFEuklmF4f7o9kqjPohdzUArrp65FSCKyOWNvi5H7FbBF9zXTasYuX3T3jll__qn-WcMt_xZPHiQFDEKJxhxTD5"/>
+</div>
+<div class="px-margin-mobile mt-8">
+<div class="flex items-start gap-4 mb-6">
+<span class="material-symbols-outlined text-tertiary">location_on</span>
+<div>
+<p class="text-on-surface font-bold">Av. De los Shyris N34-11</p>
+<p class="text-on-surface-variant">Quito, Ecuador</p>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-4 font-label-caps tracking-widest uppercase">
+                    Get Directions
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component Execution) -->
+<footer class="bg-surface-container-lowest px-5 py-stack-lg border-t border-outline-variant">
+<div class="mb-8">
+<div class="font-display-lg text-[24px] text-primary tracking-tighter uppercase mb-4">QUITO LUXURY MOTORS</div>
+<p class="text-on-surface-variant font-body-md opacity-80">Redefining automotive luxury in the Andes through precision engineering and exclusive service.</p>
+</div>
+<div class="grid grid-cols-2 gap-y-6 mb-12">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Showroom Location</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Corporate Sales</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Career</a>
+</div>
+<div class="text-[10px] text-on-surface-variant uppercase tracking-widest opacity-60">
+            © 2024 QUITO LUXURY MOTORS. ELITE AUTOMOTIVE ENGINEERING IN THE ANDES.
+        </div>
+</footer>
+<!-- Bottom Mobile Nav (As requested for mobile focus) -->
+<div class="fixed bottom-0 w-full bg-surface/90 backdrop-blur-xl border-t border-outline-variant/30 flex justify-around py-3 px-2 z-50 md:hidden">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-label-caps">HOME</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="text-[10px] font-label-caps">MODELS</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-label-caps">FIND</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-label-caps">CONTACT</span>
+</button>
+</div>
+<!-- Floating Action Button - Mobile Focused -->
+<button class="fixed bottom-24 right-5 bg-tertiary text-on-tertiary-fixed w-14 h-14 rounded-none flex items-center justify-center shadow-xl z-40 transition-transform active:scale-95">
+<span class="material-symbols-outlined">chat</span>
+</button>
+<script>
+        // Atmospheric Micro-interaction for cards
+        document.querySelectorAll('.bg-surface-container-low').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+                card.style.transition = 'transform 0.2s ease';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+
+        // Simple scroll observer for nav transparency
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+                nav.style.backgroundColor = 'rgba(18, 19, 23, 0.95)';
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.style.backgroundColor = 'rgba(18, 19, 23, 0.7)';
+            }
+        });
+    </script>
+</body></html>

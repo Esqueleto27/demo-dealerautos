@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inventory | QUITO LUXURY MOTORS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#121317",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-tertiary-fixed": "#261a00",
+                    "surface-container-lowest": "#0d0e12",
+                    "background": "#121317",
+                    "on-surface-variant": "#c4c7c7",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "outline-variant": "#444748",
+                    "on-tertiary": "#402d00",
+                    "secondary-container": "#474746",
+                    "tertiary-container": "#110a00",
+                    "surface-variant": "#343539",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "surface-bright": "#38393d",
+                    "tertiary-fixed": "#ffdf9f",
+                    "primary": "#c9c6c5",
+                    "primary-container": "#0b0b0b",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "on-tertiary-fixed-variant": "#5a430e",
+                    "error": "#ffb4ab",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#91763c",
+                    "on-surface": "#e3e2e7",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary": "#e3c281",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-primary": "#5f5e5e",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container-highest": "#343539",
+                    "surface": "#121317",
+                    "tertiary-fixed-dim": "#e3c281",
+                    "surface-container-high": "#292a2e",
+                    "outline": "#8e9192",
+                    "surface-container-low": "#1a1b1f",
+                    "surface-container": "#1e1f23",
+                    "on-secondary-container": "#b7b5b4",
+                    "inverse-on-surface": "#2f3034",
+                    "surface-tint": "#c9c6c5",
+                    "error-container": "#93000a",
+                    "on-error-container": "#ffdad6",
+                    "inverse-surface": "#e3e2e7",
+                    "on-primary": "#313030",
+                    "on-background": "#e3e2e7",
+                    "on-primary-container": "#7b7979"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "stack-lg": "64px",
+                    "stack-sm": "16px",
+                    "gutter": "24px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "stack-md": "32px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Manrope"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0B0B0B;
+            color: #E3E2E7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(28, 28, 28, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-glow:hover {
+            box-shadow: 0 0 20px rgba(227, 194, 129, 0.2);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-body-md bg-background overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-[30px] border-b-2 border-primary/20 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<a class="font-display-lg text-[24px] md:text-display-lg text-primary tracking-tighter uppercase" href="#">QUITO LUXURY MOTORS</a>
+<nav class="hidden md:flex items-center space-x-8 font-body-md text-body-md uppercase tracking-wider">
+<a class="text-primary border-b-2 border-primary pb-1 transition-all duration-300 ease-in-out" href="#">Inventory</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300 ease-in-out" href="#">Pre-Owned</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300 ease-in-out" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300 ease-in-out" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300 ease-in-out" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="hidden md:block bg-tertiary text-on-tertiary px-6 py-2 font-label-caps hover:scale-[1.02] transition-transform duration-300">INQUIRE NOW</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-[120px] pb-stack-lg">
+<!-- Hero Title -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-stack-md">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface uppercase mb-4">Current Fleet</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Discover an unparalleled selection of elite automotive engineering, curated for the discerning driver in the heart of the Andes.</p>
+</section>
+<!-- Search & Filters -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-stack-lg">
+<div class="glass-panel p-6 md:p-8 rounded-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-8">
+<!-- Brand -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Brand</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none appearance-none">
+<option class="bg-surface-dim">All Manufacturers</option>
+<option class="bg-surface-dim">Mercedes-Benz</option>
+<option class="bg-surface-dim">BMW</option>
+<option class="bg-surface-dim">Audi</option>
+<option class="bg-surface-dim">Land Rover</option>
+<option class="bg-surface-dim">Porsche</option>
+</select>
+</div>
+<!-- Model -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Model</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none">
+<option class="bg-surface-dim">All Models</option>
+<option class="bg-surface-dim">S-Class</option>
+<option class="bg-surface-dim">X5</option>
+<option class="bg-surface-dim">Q8</option>
+<option class="bg-surface-dim">Defender</option>
+</select>
+</div>
+<!-- Year -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Year</label>
+<div class="flex gap-2">
+<input class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none" placeholder="From" type="number"/>
+<input class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none" placeholder="To" type="number"/>
+</div>
+</div>
+<!-- Price Range -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Price Range</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none">
+<option class="bg-surface-dim">Any Price</option>
+<option class="bg-surface-dim">$50k - $100k</option>
+<option class="bg-surface-dim">$100k - $200k</option>
+<option class="bg-surface-dim">$200k+</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Body Style -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Body Style</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none">
+<option class="bg-surface-dim">All Styles</option>
+<option class="bg-surface-dim">Sedan</option>
+<option class="bg-surface-dim">SUV</option>
+<option class="bg-surface-dim">Coupe</option>
+</select>
+</div>
+<!-- Transmission -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Transmission</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none">
+<option class="bg-surface-dim">All Transmissions</option>
+<option class="bg-surface-dim">Automatic</option>
+<option class="bg-surface-dim">Manual</option>
+</select>
+</div>
+<!-- Fuel Type -->
+<div class="space-y-2">
+<label class="font-label-caps text-tertiary uppercase">Fuel Type</label>
+<select class="w-full bg-transparent border-b border-outline-variant text-on-surface py-2 focus:border-tertiary focus:ring-0 outline-none">
+<option class="bg-surface-dim">All Fuel Types</option>
+<option class="bg-surface-dim">Gasoline</option>
+<option class="bg-surface-dim">Hybrid</option>
+<option class="bg-surface-dim">Electric</option>
+</select>
+</div>
+<div class="flex items-end">
+<button class="w-full bg-tertiary text-on-tertiary py-3 font-label-caps uppercase tracking-widest hover:scale-[1.02] transition-transform duration-300">Filter Results</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Inventory Grid -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Mercedes -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A side-profile studio shot of a sleek 2024 Mercedes-Benz S-Class in obsidian black. The car is illuminated by soft, cinematic overhead lighting highlighting its elegant curves and polished chrome details. The background is a minimalist dark gray studio environment, conveying extreme luxury and technological sophistication." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBiNAvlfWJgN3kpcGBuB3XdvdMws3zmSHfZZfW9ymxDvNpH3vwkW4XVDgffH6cNaa3gKROFMEokFDnugp4BmTCMJBd-_xz-VI5DMBXvpbR1y5InYT6EsfzlgT6v0naa-xTu11iYWlrkVILkz8CJm5W3bvCxgyweKNk_mYTwXT1VwMPqr9sbgwcKwnTetbcD3iUq3yLb9Qv9r-nUx-fXKkAHzI59vMSNGGBEzOBxPA57NZ3qpsbvwm_YKniBc8J3nTuyzX6Fj4hySOmv')"></div>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary px-3 py-1 font-label-caps">NEW ARRIVAL</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2024</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Mercedes-Benz S-Class</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$114,500</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">1,200 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">Automatic</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Hybrid</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2024 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+<!-- Card 2: BMW -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A dynamic front-three-quarter view of a BMW X5 in alpine white, parked on a high-altitude Andean mountain road at dusk. The golden hour light reflects off the metallic finish, with the rugged mountains of Quito blurred in the distance. The car looks powerful and ready for versatile luxury driving." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxm5kAqB-0IcvnTJybkUka31Dyb0UVHB3XcyGtCv5Q6hk9ac5vJo4HWCZn9vUZlSYmVV-pba9kL7l4pEtQ_cyEImSsmvWcU8cK8wZPWI9UmaWf-zGGtIps73cjro2Dt_zCcf7wVgkDF8HNL89xMd0xh5uQVbppWXuZaoq9mLFQzMiJDueqdWc5DLMVt-RkVUVRfkz6eerCnlaISskzO1nCxWClLjve2cBdZvs2qHvaRtEfGwnuCJ4zj3_fkNt2GNnKYIlBgUazhaOJ')"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2023</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">BMW X5 xDrive40i</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$82,900</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">15,400 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">Automatic</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Gasoline</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2023 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+<!-- Card 3: Audi -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A close-up view of the aggressive front grille and Matrix LED headlights of a dark metallic grey Audi Q8. The shot is low-angle, emphasizing the SUV's wide stance and modern aesthetic. Dramatic key lighting creates sharp reflections on the bonnet and wheels, set in a polished concrete garage." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkLr0ioZ0OqG6GbqoqRI1EBXgxJzb8KeQiFtPNkJxMbqpPq9XqWufOuL00hYTs53dm4J8E6XbxtUJ8WKcLq5aanU1aew1eBKHvM16meDwxOmjC6PKA1cM5-xZ9pwxjrxl8s-w61gcAV9R1lYy2xMGZMPU7Z2d7bOFN1VTP2HmPo-GUhgVyJnqdthfb7igSYWndO3E1ucz9qygwOkZsuTQhTTwQNea4O20biVH24SAB9kPLdhnASLup_qjXq6dWv4mnW1-q1fQyelSk')"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2024</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Audi Q8 Prestige</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$98,000</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">800 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">Automatic</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Gasoline</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2024 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+<!-- Card 4: Land Rover -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A rugged yet luxurious Land Rover Defender 110 in Carpathian Grey, captured in a dramatic landscape of volcanic rocks and misty clouds typical of the Ecuadorian highlands. The vehicle's iconic boxy silhouette is softened by the diffused morning light, emphasizing its premium off-road heritage." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDe7PLWMgpHIlOeMBxLXD4DCHj7iPlXkDSOf4E972zxBSGd82cZXjZf3B-aIrrbn2mib0bzZQJ_Aq4kTT0qJbTBKhddDr7vyyvYlf2FgaMh5h6BtvAaYP31nPtCvLYjLMhYA_E5VB7VUS8UPc0f-4lg1xG8MjaRbmHIF0-lRYlOE1Bg15oa26XLwt5AaJa3S8NgFNg75ab43IpzWvLeuDYqw1NhqA25140txQft9DGiUr2_BmREvGiaozDchSQk06iKM8K7pmWxrUH4')"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2024</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Land Rover Defender</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$105,900</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">4,500 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">Automatic</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Diesel</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2024 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+<!-- Card 5: Porsche -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An elegant Porsche 911 Carrera in guards red, positioned under a single dramatic spotlight in a darkened luxury showroom. The light glints off the sleek sloping roofline and iconic round headlights. The atmosphere is one of pure performance and timeless automotive design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9LiSPm5Es-ykoJicry36sHKM5l1CyoOlmD6ULz_YawZfdAG7xM7LrxtVUyXh4BFn3da4c4kAQF4sSieO3TZ14-zaj9WYGNis6N95gJ-Lv8y8BaEfZO1b2Zy5NQbTA_RdnEUnU0Av0pf_h3y5QUSu07eNhvULxFhcI0GaOLQa2CBTuGhyKEwqBPG5kJFoDKXFh9eTcPCWiGiFjYOZn7MxU1PZ3IkNQpa-jsC0JpWxCYmkr_nIDQYiPmPaf16Wxt6rekOt_MVSD3oYA')"></div>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary px-3 py-1 font-label-caps">CERTIFIED</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2022</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Porsche 911 Carrera</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$145,000</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">12,000 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">PDK</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Gasoline</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2022 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+<!-- Card 6: Bentley -->
+<div class="group bg-[#1C1C1C] border border-white/10 overflow-hidden hover:border-tertiary/50 transition-all duration-500 gold-glow">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A side view of a Bentley Bentayga in a deep emerald green metallic finish. The vehicle is parked outside a modern architectural masterpiece in Cumbayá, Quito, with large glass windows reflecting the twilight sky. The image exudes wealth, comfort, and ultimate status." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPXFmwfi2qRQM1io56zDjzEGkaxGB2a0RXAf7G8G15OEgOmBpxKnKK8VZ3d_x8wuaXXCOffCEUIB-1rBn5heZBbEicIA4XgUP2OzIm6Y95IpMCONYbeQeB5-jahLUrDPT-uUQcRPBcniw8YRipB6BlUxof9ly7Aln-yJMnwqwMtWEWjDy3FBaVcDbkkTM61s4o9dRwaxzH6MRnU0WHK8DSnh-vAF_y07rh-pKFgZYR1W1NIGvXfbHF46RgLy6skNiiQlokIc3c2yLL')"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-tertiary mb-1">2023</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Bentley Bentayga V8</h3>
+</div>
+<p class="font-headline-md text-headline-md text-tertiary">$265,000</p>
+</div>
+<div class="grid grid-cols-2 gap-y-4 border-t border-white/10 pt-4 mb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">speed</span>
+<span class="text-body-md">3,100 km</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">settings_suggest</span>
+<span class="text-body-md">Automatic</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">local_gas_station</span>
+<span class="text-body-md">Gasoline</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 18px;">calendar_month</span>
+<span class="text-body-md">2023 Model</span>
+</div>
+</div>
+<button class="w-full border border-tertiary text-tertiary py-3 font-label-caps hover:bg-tertiary hover:text-on-tertiary transition-all duration-300">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center mt-stack-lg space-x-4">
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant text-on-surface hover:border-tertiary hover:text-tertiary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center border border-tertiary text-tertiary bg-tertiary/10">1</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant text-on-surface hover:border-tertiary hover:text-tertiary transition-colors">2</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant text-on-surface hover:border-tertiary hover:text-tertiary transition-colors">3</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant text-on-surface hover:border-tertiary hover:text-tertiary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-6">
+<h2 class="font-display-lg text-headline-md text-primary tracking-tighter uppercase">QUITO LUXURY MOTORS</h2>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80">The pinnacle of automotive excellence in Ecuador. Defining high-end mobility since 1998.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-caps text-primary uppercase mb-6">Inventory</h4>
+<nav class="flex flex-col space-y-3 font-body-md text-body-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">New Vehicles</a>
+<a class="hover:text-primary transition-colors" href="#">Pre-Owned Elite</a>
+<a class="hover:text-primary transition-colors" href="#">Limited Heritage Edition</a>
+<a class="hover:text-primary transition-colors" href="#">Fleet Services</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-caps text-primary uppercase mb-6">Experience</h4>
+<nav class="flex flex-col space-y-3 font-body-md text-body-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Showroom Location</a>
+<a class="hover:text-primary transition-colors" href="#">Corporate Sales</a>
+<a class="hover:text-primary transition-colors" href="#">Career Opportunities</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-caps text-primary uppercase mb-6">Connect</h4>
+<div class="flex gap-4 mb-6">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Quito, Ecuador<br/>Av. de los Granados &amp; Eloy Alfaro</p>
+</div>
+</div>
+<div class="mt-stack-lg pt-8 border-t border-outline-variant/30 text-center px-margin-mobile">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 QUITO LUXURY MOTORS. ELITE AUTOMOTIVE ENGINEERING IN THE ANDES.</p>
+</div>
+</footer>
+<!-- Interactive script for simple filter animation -->
+<script>
+        // Simple scroll effect for TopNavBar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-4');
+                header.classList.remove('py-6');
+                header.classList.add('bg-surface/90');
+            } else {
+                header.classList.add('py-6');
+                header.classList.remove('py-4');
+                header.classList.remove('bg-surface/90');
+            }
+        });
+    </script>
+</body></html>
